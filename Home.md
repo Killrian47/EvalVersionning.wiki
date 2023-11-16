@@ -14,7 +14,7 @@ Translated with www.DeepL.com/Translator (free version)
  
 Example:
 ``bash
-git checkout -b feature/new-feature
+git checkout -b feature/newFeature
 
 
 # Commits Nomenclature Rules
