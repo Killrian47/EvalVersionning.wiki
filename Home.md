@@ -1,5 +1,10 @@
 # Nomenclature rules
- 
+
+## Workflow
+
+Our team has adopted a branch-based workflow, where each new feature or fix is developed in a dedicated branch. Once the task is complete, a Pull Request is opened to merge the branch into the main branch, ensuring seamless integration and the ability to review changes before merging. This workflow enables efficient management of different functionalities in simultaneous development, while maintaining a clean and organized code history structure.
+
+Translated with www.DeepL.com/Translator (free version) 
 ## Branches
  
 - Use explicit, descriptive branch names.
