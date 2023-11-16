@@ -8,8 +8,8 @@ Translated with www.DeepL.com/Translator (free version)
 ## Branches
  
 - Use explicit, descriptive branch names.
-- For features, use the format: `feature/feature-name`.
-- For corrections, use the format: `fix/correction-name`.
+- For features, use the format: `feature/featureName`.
+- For corrections, use the format: `fix/correctionName`.
 - Avoid vague or generic branch names.
  
 Example:
